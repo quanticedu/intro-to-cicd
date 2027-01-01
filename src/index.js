@@ -3,3 +3,5 @@ function sayHi(name) {
 }
 
 module.exports = sayHi
+
+#This comment is for testing purposes
